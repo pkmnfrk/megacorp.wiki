@@ -1,5 +1,3 @@
-# Custom Quests
-
 If you wish to create custom quests, read forth and learn. It's a bit tricky, but you can do it!
 
 You will need to create at least two files in this folder: a JSON file that has the quest data, and a text file with translation strings. More on the latter one later.
