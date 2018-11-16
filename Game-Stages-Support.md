@@ -2,7 +2,7 @@ The [Game Stages](https://minecraft.curseforge.com/projects/game-stages) mod can
 
 ## Gating quests and Vending Machine items
 
-Both in [quest definitions](Custom-Quests.md) and in the [Vending Machine](Vending-Machine.md), you can gate items behind stages. If the quest or item is not available, it will be completely hidden. In both situations, you will add a `game_stages` key to the definition. This key can be either a string, an array or a nested array. Each will be explained:
+Both in [quest definitions](Custom-Quests) and in the [Vending Machine](Vending-Machine), you can gate items behind stages. If the quest or item is not available, it will be completely hidden. In both situations, you will add a `game_stages` key to the definition. This key can be either a string, an array or a nested array. Each will be explained:
 
 ### String
 ```
@@ -57,4 +57,4 @@ If you are creating a custom quest, add this to its definition. If you wish to m
 }
 ```
 
-As described on [Custom Quests](Custom-Quests.md), the `$player` variable will resolve to the username of the player whose corporation completed the quest. Note that this is the _owner_ of the corporation, not the player who actually submitted the items (if they are different).
+As described on [Custom Quests](Custom-Quests), the `$player` variable will resolve to the username of the player whose corporation completed the quest. Note that this is the _owner_ of the corporation, not the player who actually submitted the items (if they are different).

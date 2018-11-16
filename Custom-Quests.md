@@ -43,7 +43,7 @@ This is a lot, but again, some careful reading will prove useful. Here's what ea
 | rand | This specifies how much randomness to apply to the final work order value. A value of 0.25, for example, means a randomness of +/- 25%. This should not go below zero, or above 1. |
 | baseprofit | The amount of money that a single item is worth in this work order at level 0. This value grows by 10% for each completed level. |
 | command | If you want to execute some custom behaviour when a work order is completed, put the command here and it will automatically run. If you need to reference the player, put `$player` in, and it will be replaced with the owner's username (`@p` and the like will not work correctly, since commands run in the context of the server itself. This is to ensure commands can have the permissions they need). Finally, note that commands can only be run if the player is online at the time. |
-| game_stages | If you wish to use the [Game Stages](https://minecraft.curseforge.com/projects/game-stages) mod, you can filter the quests to make it unavailable until the player has a specific stage. See [Game Stages Support](Game-Stages-Support.md) for more information. |
+| game_stages | If you wish to use the [Game Stages](https://minecraft.curseforge.com/projects/game-stages) mod, you can filter the quests to make it unavailable until the player has a specific stage. See [Game Stages Support](Game-Stages-Support) for more information. |
 
 ### Sidebar: The math
 
@@ -101,7 +101,7 @@ letthemeatcake.desc=Insert a clever description here
 
 Basically, just put the id of the quest you made above on both lines, and put the actual text in you want. Every quest you make should go into the same language file on separate lines, even if you split your quests into multiple files.
 
-For bigger examples, check inside the MegaCorp .jar file (it's actually a ZIP file, so you can open it with 7-Zip or your favourite program), and look in the [assets/megacorp/quests folder](/src/main/resources/assets/megacorp/quests).
+For bigger examples, check inside the MegaCorp .jar file (it's actually a ZIP file, so you can open it with 7-Zip or your favourite program), and look in the [assets/megacorp/quests folder](https://github.com/pkmnfrk/megacorp/src/main/resources/assets/megacorp/quests).
 
 One other thing: You can also use this to override existing quests if you want to tweak the properties. The biggest use of this might be to add a server command to a built in quest. In this case, you only need to specify the properties you want to change:
 

@@ -51,5 +51,5 @@ Here's what each key means:
 | cost | The price of the item, measured in `mB`. |
 | cost_type | The currency to use. This can be `money` or `dense_money`. |
 | nbt | If the item should have some NBT data attached, use this. What you can put here is beyond the scope of this document, but if you search `minecraft item nbt` in your favourite search engine, you should be able to find something. Also, this should be in JSON object form, not in the condensed form you would use in game. |
-| game_stages | If you use the [Game Stages](https://minecraft.curseforge.com/projects/game-stages) mod, you can lock an item behind stages. See [Game Stages Support](Game-Stages-Support.md) for more information. |
+| game_stages | If you use the [Game Stages](https://minecraft.curseforge.com/projects/game-stages) mod, you can lock an item behind stages. See [Game Stages Support](Game-Stages-Support) for more information. |
 
