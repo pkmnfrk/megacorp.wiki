@@ -1,8 +1,8 @@
 The [Game Stages](https://minecraft.curseforge.com/projects/game-stages) mod can be used to guide player progression down specific paths, and lock items and recipes behind gates. MegaCorp has support for this mod both in terms of locking quests behind stages, and in terms of unlocking stages.
 
-## Gating quests and Vending Machine items
+## Gating quests, rewards and Vending Machine items
 
-Both in [quest definitions](Custom-Quests) and in the [Vending Machine](Vending-Machine), you can gate items behind stages. If the quest or item is not available, it will be completely hidden. In both situations, you will add a `game_stages` key to the definition. This key can be either a string, an array or a nested array. Each will be explained:
+In [quest definitions](Custom-Quests), [reward definitions](Custom-Rewards) and in the [Vending Machine](Vending-Machine), you can gate things behind stages. If the thing is not available, it will be completely hidden. In all cases, you will add a `game_stages` key to the definition. This key can be either a string, an array or a nested array. Each will be explained:
 
 ### String
 ```
